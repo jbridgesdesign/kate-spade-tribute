@@ -1,0 +1,62 @@
+body {
+  font-family: 'Slabo 27px', serif;
+  margin: 0;
+}
+
+#main {
+  margin: 0;
+}
+
+#header {
+  background: #D80083;
+  padding: 5px 0 5px 0;
+  margin-bottom: 15px;
+}
+
+h1#title {
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+}
+
+#img-div {
+  margin: 0;
+}
+#image {
+  width: 20%;
+  display: block;
+  margin: 0 auto; 
+  max-width: 500px;
+}
+#img-caption {
+  display: block;
+  margin: 0 auto;
+  width: 20%;
+  padding: 0 0 10px 0;
+}
+
+main {
+  background-color: #000;
+  color: #FFF;
+  padding: 20px;
+}
+
+#tribute-info {
+  width: 25%;
+  display: block;
+  margin: 0 auto;
+}
+
+a {
+  color: #D80083;
+}
+a:hover#tribute-link {
+  color: #FFF;
+}
+
+footer {
+  padding: 0 10px 5px 10px;
+  text-align: center;
+}
